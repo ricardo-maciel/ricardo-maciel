@@ -1,24 +1,40 @@
-<div>
-  <a href="https://github.com/ricardo-maciel">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ricardo-maciel&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ricardo-maciel&layout=compact&langs_count=6&theme=tokyonight"/>
-</div>
-<div style="display: inline_block"><br>
-  <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-</div>
- 
- <br>
- 
-  ### Pra conteúdo sobre programação segue a gente nas redes abaixo!
- 
-<div> 
-  <a href="https://www.youtube.com/maciel-kako" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
-  <a href="https://www.instagram.com/ricardo.m.maciel" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-   <a href = "mailto:ricardo.m.maciel@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/ricardo-maciel-b79652134/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
- 
-  ![Snake animation](https://github.com/ricardo-maciel/ricardo-maciel/blob/output/github-contribution-grid-snake.svg)
+<p>
+  <img src="assets/banner.svg" width="100%" alt="Ricardo Maciel, desenvolvedor MuleSoft e DataWeave">
+</p>
 
-</div>
+Sou desenvolvedor MuleSoft. Integro sistemas com APIs e transformo dados com DataWeave. Aqui compartilho o que estudo, em cursos e demos que você pode abrir no navegador ou replicar no seu ambiente.
+
+## Projetos
+
+### [MuleAcademy](https://github.com/ricardo-maciel/MULE-ACADEMY)
+
+Curso interativo e gratuito para quem está começando em integração: APIs, JSON, XML, CSV, DataWeave e MuleSoft, com aulas visuais e simuladores.
+
+**[Abrir o curso](https://ricardo-maciel.github.io/MULE-ACADEMY/dashboard.html)**
+
+### [MCP Bridge com MuleSoft](https://github.com/ricardo-maciel/MCP---Demo-Clientes-CRUD)
+
+Demo de como expor uma API REST do Anypoint Platform como ferramentas para agentes de IA, usando Omni Gateway e MCP Bridge. Inclui o RAML, a aplicação e o passo a passo.
+
+**[Ler o manual técnico](https://ricardo-maciel.github.io/MCP---Demo-Clientes-CRUD/implementacao_passo_a_passo_mcp_bridge.html)** ou **[entender a história do MCP](https://ricardo-maciel.github.io/MCP---Demo-Clientes-CRUD/historia-do-mcp.html)**
+
+## Com o que trabalho e estudo
+
+| Área | Ferramentas |
+|---|---|
+| **Integração** | MuleSoft, Anypoint Studio, CloudHub |
+| **Dados** | DataWeave, JSON, XML, CSV |
+| **APIs** | REST, RAML, API Manager, Exchange |
+| **IA** | MCP, MCP Bridge, Omni Gateway |
+| **Web** | JavaScript, HTML, CSS |
+
+## Vamos conversar
+
+[LinkedIn](https://www.linkedin.com/in/ricardo-maciel-b79652134/) &nbsp; [YouTube](https://www.youtube.com/maciel-kako) &nbsp; [Instagram](https://www.instagram.com/ricardo.m.maciel) &nbsp; [E-mail](mailto:ricardo.m.maciel@gmail.com)
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ricardo-maciel/ricardo-maciel/output/github-contribution-grid-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/ricardo-maciel/ricardo-maciel/output/github-contribution-grid-snake.svg" width="100%" alt="Cobrinha percorrendo meu gráfico de contribuições do GitHub">
+  </picture>
+</p>
